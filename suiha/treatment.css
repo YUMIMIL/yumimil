@@ -1,0 +1,69 @@
+.article.st-page{width:min(1100px,89%);padding-top:38px}
+.st-page .back{margin-bottom:32px}
+.st-guide,.st-info{font:400 1rem/1.95 var(--sans);letter-spacing:.034em;overflow-wrap:anywhere;color:var(--ink);min-width:0}
+.st-guide *,.st-info *{box-sizing:border-box;min-width:0}
+.st-guide :is(p,h1,h2,h3,figure,ol,li){margin:0;padding:0}
+.st-guide :is(.st-summary,.st-care p,.st-flow p){white-space:pre-line}
+.st-guide img{display:block;width:100%;height:auto}
+.st-top{display:flex;align-items:center;justify-content:space-between;gap:6%}
+.st-copy{flex:1;padding:14px 0 22px}
+.st-guide .st-eyebrow{display:flex;align-items:center;gap:16px;text-transform:uppercase;font:400 .86rem/1.5 var(--en);color:var(--heading);letter-spacing:.21em}
+.st-eyebrow:before,.st-title span:after{content:"";width:40px;height:1px;background:var(--gold);flex:none}
+.st-guide .st-top h1{margin:18px 0 22px;font:400 clamp(32px,3.6vw,54px)/1.4 var(--min);color:var(--deep);letter-spacing:.07em}
+.st-top .st-summary{font:400 1rem/2 var(--sans);letter-spacing:.04em}
+.st-top .st-duration{display:flex;align-items:baseline;gap:6px 23px;border-top:1px solid var(--line);padding-top:14px;margin-top:28px;flex-wrap:wrap;color:var(--deep);font:400 1rem/1.75 var(--sans)}
+.st-duration span{font-size:.91rem;color:var(--heading)}
+.st-duration b{font:400 1.18rem/1.6 var(--min);letter-spacing:.05em}
+.st-top .st-main{width:50%;position:relative}
+.st-main img{border-radius:clamp(65px,8vw,132px) 0 0 0;max-height:550px;object-fit:contain}
+.st-guide .st-care{margin-top:42px;display:flex;padding:32px 4%;background:var(--tint);border-top:1px solid var(--line)}
+.st-care>div{flex:1}
+.st-care>div:has(+div){padding-right:4%}
+.st-care>div+div{border-left:1px solid var(--stroke);padding-left:4%}
+.st-care h2{color:var(--deep);font:500 1.16rem/1.7 var(--min);letter-spacing:.055em;margin-bottom:9px}
+.st-care p,.st-flow p{font:400 .965rem/1.9 var(--sans);letter-spacing:.035em;color:var(--ink)}
+.st-guide .st-flow,.st-page .st-info{margin-top:64px}
+.st-guide .st-title,.st-page .st-title{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;font:400 1rem/1.6 var(--min);letter-spacing:.07em;color:var(--deep);margin:0 0 27px}
+.st-title span{display:inline-flex;align-items:center;gap:20px;color:var(--heading);font:400 clamp(36px,3.3vw,49px)/1.12 var(--en);letter-spacing:.03em}
+.st-flow ol{list-style:none;border-bottom:1px solid var(--line)}
+.st-flow ol>li{border-top:1px solid var(--line);display:flex;gap:4%;padding:26px 0;align-items:center}
+.st-flow li>div{flex:1}
+.st-flow .st-no{font:italic 400 2.18rem/1.15 var(--en);color:var(--heading);letter-spacing:.025em;text-align:center;width:8%;flex:none}
+.st-flow li h3{font:400 1.32rem/1.65 var(--min);color:var(--deep);letter-spacing:.05em}
+.st-flow li h3+p{margin-top:9px}
+.st-flow li figure{width:21%;flex:none}
+.st-flow figure img{max-height:230px;object-fit:contain}
+.st-page .st-info dl{margin-top:0}
+.st-page .st-info dt{background:var(--tint);color:var(--deep)}
+.st-page .st-info :is(dt,dd){padding:18px 22px}
+.st-page .st-info p{font-size:.94rem}
+.st-page .st-info .actions{margin-top:30px}
+.st-page .st-info .cta{white-space:normal;text-align:center}
+@media(max-width:740px){
+ .article.st-page{padding-top:20px}
+ .st-page .back{margin-bottom:19px}
+ .st-top{display:block}
+ .st-top .st-main{width:100%;margin-top:20px}
+ .st-copy{padding:0}
+ .st-guide .st-top h1{font-size:31px;margin:9px 0 14px}
+ .st-top .st-summary{font-size:.94rem;line-height:1.9}
+ .st-top .st-duration{margin-top:16px;padding-top:11px}
+ .st-duration b{font-size:1.05rem}
+ .st-guide .st-care{margin-top:22px;display:block;padding:20px}
+ .st-care>div:has(+div){padding-right:0}
+ .st-care>div+div{margin-top:16px;border:0;border-top:1px solid var(--line);padding:14px 0 0}
+ .st-care h2{font-size:1.07rem;margin-bottom:6px}
+ .st-care p,.st-flow p{font-size:.92rem}
+ .st-guide .st-flow,.st-page .st-info{margin-top:40px}
+ .st-guide .st-title,.st-page .st-title{margin-bottom:19px;gap:10px 13px;font-size:.93rem}
+ .st-title span{font-size:33px;gap:13px}
+ .st-title span:after{width:24px}
+ .st-flow ol>li{display:grid;grid-template-columns:34px minmax(0,1fr);padding:22px 0;gap:13px 12px;align-items:start}
+ .st-flow .st-no{width:auto;font-size:1.65rem;text-align:left}
+ .st-flow li h3{font-size:1.14rem}
+ .st-flow li figure{grid-column:2;width:100%}
+ .st-flow figure img{max-height:none}
+ .st-info dl{grid-template-columns:1fr}
+ .st-page .st-info :is(dt,dd){padding:12px 14px;font-size:.96rem}
+ .st-page .st-info .actions a{flex:1 1 180px}
+}

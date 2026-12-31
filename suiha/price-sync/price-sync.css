@@ -1,0 +1,60 @@
+:root{--ink:#1e4058;--paper:#f0f6f9;--line:#c6d9e2;--gold:#a18257;--sans:"SUIHA Zen Kaku Gothic New",sans-serif;--serif:"SUIHA Shippori Mincho",serif;--en:"SUIHA Cormorant Garamond",serif}
+*{box-sizing:border-box}
+body,h1,h2,p{margin:0;font-weight:500}
+body{font:500 16px/1.9 var(--sans);letter-spacing:.034em;color:var(--ink);background:#fff}
+header,footer,.intro,.desk,aside{width:min(1080px,90%);margin-inline:auto}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:21px 0}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+.brand{font:500 32px/1.4 var(--en);letter-spacing:.14em}
+.brand em{font-style:normal;font-size:.69em;letter-spacing:.1em}
+.back,small,#plus,#err{font-size:.91rem}
+.intro{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:clamp(30px,5vw,70px) 0 36px}
+.cap{font:500 19px/1.4 var(--en);letter-spacing:.13em;display:flex;align-items:center;gap:15px;color:#426379}
+.cap:before{content:'';display:inline-block;width:37px;height:1px;background:var(--gold)}
+h1{font:500 clamp(1.7rem,3.35vw,2.6rem)/1.5 var(--serif);margin-top:10px;letter-spacing:.045em}
+h2{font:500 1.48rem/1.6 var(--serif);margin-bottom:16px}
+.intro p{color:#425d70}
+.desk{display:grid;grid-template-columns:40% 1fr;gap:7%;align-items:start}
+.edit{background:linear-gradient(123deg,#f1f7fa,#e5f1f6);padding:clamp(24px,3vw,45px)}
+.edit h2{padding-bottom:17px;border-bottom:1px solid #bed3de}
+label{display:block;font-size:.95rem;margin-block:18px 6px}
+select,.input{background:white;border:1px solid #9cb8c9;color:var(--ink);font:inherit;width:100%;min-height:50px;padding:6px 14px;border-radius:2px}
+select{cursor:pointer}
+.input{display:flex;align-items:center;gap:10px}
+input{width:0;min-width:0;flex:1;text-align:right;border:0;font:500 2.15rem/1.35 var(--en);color:inherit;letter-spacing:.04em;background:none}
+.input:focus-within,button:focus-visible,select:focus-visible{outline:2px solid #2d667d;outline-offset:3px}
+input:focus{outline:none}
+#plus{margin-top:7px;text-align:right}
+#err{color:#8b3423}
+.buttons{display:flex;align-items:center;gap:10px 18px;margin-top:24px;flex-wrap:wrap}
+button{cursor:pointer;min-height:48px;background:none;color:inherit;border:0;font:inherit;padding:6px 0}
+#try{background:#23536e;color:#fff;flex:1 1 145px;padding-inline:12px;letter-spacing:.04em;border-radius:2px}
+#try:hover{background:#163d55}
+#reset{font-size:.92rem;text-decoration:underline;text-underline-offset:5px}
+.proof{min-width:0}
+.sheet,.table{margin-block:0 30px}
+.sheet p{line-height:2.15}
+.proof h2{margin-top:5px}
+[data-sum]{white-space:nowrap;font:500 1.32rem var(--serif);background:linear-gradient(transparent 82%,#b9e3f0 82%);padding-bottom:.1em;font-variant-numeric:tabular-nums}
+.sheet [data-sum]{font-size:1.1rem}
+.entry,.calculation{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;border-block:1px solid var(--line)}
+.entry strong{font:500 1.18rem var(--serif)}
+.entry small{display:block;color:#445f70;margin-top:4px}
+.entry>div+div{text-align:right}
+.calculation{background:var(--paper);border:0;padding:18px 24px}
+aside{margin-top:50px;padding:30px 0;border-block:1px solid var(--line)}
+aside p{max-width:55rem}
+aside p+p{margin-top:.8em;color:#47667a}
+footer{padding:27px 0 38px;letter-spacing:.14em;font:500 16px var(--en)}
+@media(max-width:860px){
+ .intro{display:block;padding:24px 0 20px}.intro p{margin-top:12px}
+ .desk{display:block}.edit{padding:20px 24px}.proof{margin-top:25px}
+ .edit h2{display:none}label:first-of-type{margin-top:0}
+ .buttons{margin-top:9px}label{margin:10px 0 3px}
+ .cap{font-size:17px}h1{margin-top:4px}h2{font-size:1.3rem;margin-bottom:9px}
+ .sheet p{line-height:1.92}.sheet,.table{margin-bottom:20px}
+ .calculation{padding:12px 14px}aside{margin-top:32px}
+ header{padding:13px 0}.brand{font-size:26px}.intro br{display:none}
+}
+@media(max-width:480px){.intro .cap{display:none}.intro p{font-size:.92rem;line-height:1.75}.back{font-size:.85rem}.edit{padding:15px 18px}.brand em{display:none}input{font-size:1.78rem}h1{font-size:clamp(1.35rem,6.5vw,1.77rem)}.buttons{gap:8px}.entry{padding:12px 0}select{padding-left:10px}#plus{margin-top:2px}}

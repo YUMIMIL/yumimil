@@ -1,0 +1,40 @@
+.sd-team{border-top:1px solid var(--line);overflow-wrap:anywhere}
+.sd-team .section-title{margin-bottom:42px}
+.sd-profiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:58px 5.5%}
+.sd-profile{display:flex;gap:6%;align-items:flex-start;scroll-margin-top:15px;min-width:0}
+.sd-photo{width:39%;flex:none;aspect-ratio:4/5.5;object-fit:cover;object-position:center 30%;border-top-right-radius:60px}
+.sd-copy{flex:1;min-width:0}
+.sd-profile .sd-role{color:var(--heading);font:500 .91rem/1.55 var(--sans);letter-spacing:.12em;margin:1px 0 6px}
+.sd-copy h3{margin:0 0 9px;color:var(--deep);font:400 clamp(24px,2.1vw,32px)/1.5 var(--min);letter-spacing:.1em}
+.sd-profile .sd-field{font:400 .9rem/1.8 var(--sans);color:var(--muted);letter-spacing:.04em;margin:0 0 14px}
+.sd-profile .sd-bio{font:400 1rem/1.92 var(--sans);letter-spacing:.03em;margin:0;color:var(--ink)}
+.sd-actions{display:flex;gap:5px 20px;flex-wrap:wrap;margin-top:12px}
+.sd-actions a{display:inline-flex;align-items:center;gap:8px;color:var(--deep);font:500 .91rem/1.6 var(--sans);min-height:44px;border-bottom:1px solid var(--gold);padding:5px 0}
+.sd-actions svg{width:18px;height:18px}
+.sd-actions a:hover{color:var(--heading);border-color:currentColor}
+.sd-fictitious{margin-top:22px;font:14px/1.7 var(--sans);color:var(--muted)}
+.sd-profile:only-child{grid-column:1/-1;max-width:820px}
+.sd-profile:only-child img{width:30%}
+@media(min-width:901px){
+ .sd-team:has(.sd-profile:only-child){display:grid;grid-template-columns:26% 1fr;gap:7%}
+}
+@media(max-width:1050px){
+ .sd-profiles{grid-template-columns:1fr;gap:38px}
+ .sd-profile .sd-photo{max-width:214px}
+}
+@media(max-width:700px){
+ .sd-team .section-title{margin-bottom:26px}
+ .sd-profiles{gap:28px}
+ .sd-team .sd-profile{display:grid;grid-template-columns:32% minmax(0,1fr);gap:5px 6%;align-items:center}
+ .sd-profile+.sd-profile{padding-top:28px;border-top:1px solid var(--line)}
+ .sd-profile .sd-photo{width:100%;grid-row:1/span 3;border-top-right-radius:37px;aspect-ratio:4/5}
+ .sd-copy{display:contents}
+ .sd-copy>*{grid-column:1/-1}
+ .sd-profile:has(img) .sd-copy :is(.sd-role,h3,.sd-field){grid-column:2}
+ .sd-profile:has(img) h3{grid-row:2}
+ .sd-profile:has(img) .sd-role{grid-row:1;align-self:end}
+ .sd-profile:has(img) .sd-field{grid-row:3;align-self:start}
+ .sd-copy h3,.sd-profile .sd-role,.sd-profile .sd-field{margin:0}
+ .sd-profile .sd-bio{margin-top:10px}
+ .sd-actions{margin:2px 0 0}
+}

@@ -1,0 +1,172 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>SUIHA Clinic｜初期設定ウィザードの体験</title>
+<link rel="stylesheet" href="/suiha/fonts/fonts.css"><link rel="stylesheet" href="/suiha/setup/setup.css">
+<style>body{margin:0;background:linear-gradient(120deg,#eff6f9,#f8fbfb 55%,#e3eff4);min-height:100vh}main{padding:1px 3% 24px}.sw .sw-steps{scroll-margin-top:10px}</style>
+</head><body><main>    <section class="sw" data-demo="1" data-step="1" data-name="SUIHA CLINIC" data-stock="/suiha/light.webp" data-home="">
+        <header class="sw-top">
+            <div><div class="sw-cap" lang="en"><svg class="ic ic-mark" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22C-3 20 2 7 2 7c7 2 10 8 10 15z M12 22C27 20 22 7 22 7c-7 2-10 8-10 15z M12 22Q4 10 12 1q8 9 0 21z"/></svg> SUIHA CLINIC</div><h1>初期設定ウィザード</h1></div>
+            <a href="/suiha/clinic/">← 完成デモに戻る</a>        </header>
+        <p class="sw-info">操作見本です。入力した内容と画像はこの画面だけで使い、サイトには保存しません。</p>        <noscript>この画面にはJavaScriptが必要です。通常の「SUIHA 設定」からも医院情報を登録できます。</noscript>
+                <nav class="sw-steps" aria-label="初期設定の手順">
+            <button type="button" data-go="1"><span>01</span><b data-short="医院">医院情報</b></button><button type="button" data-go="2"><span>02</span><b data-short="写真">写真と見出し</b></button><button type="button" data-go="3"><span>03</span><b data-short="予約先">予約・連絡先</b></button><button type="button" data-go="4"><span>04</span><b data-short="アクセス">アクセス</b></button><button type="button" data-go="5"><span>05</span><b data-short="確認">最終確認</b></button>        </nav>
+        <form class="sw-form" novalidate method="post" autocomplete="off" data-original="{&quot;name&quot;:&quot;&quot;,&quot;logo&quot;:0,&quot;reserve&quot;:&quot;&quot;,&quot;line&quot;:&quot;&quot;,&quot;tel&quot;:&quot;&quot;,&quot;map&quot;:&quot;&quot;,&quot;address&quot;:&quot;&quot;,&quot;hours&quot;:&quot;&quot;,&quot;hero&quot;:0,&quot;mobile&quot;:0,&quot;headline&quot;:&quot;\u808c\u3068\u5411\u304d\u5408\u3046\u3001\n\u308f\u305f\u3057\u306e\u6642\u9593\u3002&quot;,&quot;intro&quot;:&quot;&quot;,&quot;about&quot;:&quot;&quot;,&quot;omit&quot;:&quot;1&quot;}">
+                        <button type="button" data-mini>表示イメージを見る ↗</button>
+            <div class="sw-body">
+                <div class="sw-edit">
+                    <div class="sw-statusline"><span class="sw-cap" lang="en" data-count>STEP 01 / 05</span>
+                    <button type="button" class="sw-text" data-fill>記入例を入れる</button></div>
+                    <section data-panel="1">
+                        <h2 tabindex="-1">医院の名前とロゴ</h2>
+                        <p>まずは医院名から。ロゴや紹介文は後から追加できます。</p>
+                            <div class="sw-field">
+        <label for="sw-name">医院名</label>
+                    <input id="sw-name" type="text" name="data[name]" value="" placeholder="SUIHA CLINIC">
+                <small>空欄の場合はサイトタイトル「SUIHA CLINIC」を表示します。</small>        <span class="sw-invalid" hidden></span>
+    </div>
+                                <div class="sw-field sw-picture" data-image="logo">
+        <input id="sw-logo" type="hidden" name="data[logo]" value="0">
+        <div class="sw-swatch"><svg class="ic ic-mark" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22C-3 20 2 7 2 7c7 2 10 8 10 15z M12 22C27 20 22 7 22 7c-7 2-10 8-10 15z M12 22Q4 10 12 1q8 9 0 21z"/></svg><img alt="" hidden></div>
+        <div><strong>ロゴ画像</strong><small>横長の透過PNGがおすすめです。</small>
+        <div class="sw-tools">
+            <button type="button" data-choose>画像を選ぶ</button>
+            <button type="button" class="sw-text" data-clear hidden>外す</button>
+            <input type="file" accept="image/jpeg,image/png,image/webp" hidden><button type="button" class="sw-text" data-example>見本を使う</button>        </div></div><span class="sw-invalid" hidden></span>
+    </div>
+                                <div class="sw-field">
+        <label for="sw-about">医院の紹介文</label>
+                    <textarea rows="2" id="sw-about" name="data[about]" placeholder="例　私たちが診療で大切にしていること"></textarea>
+                <small>トップの「当院について」に掲載します。</small>        <span class="sw-invalid" hidden></span>
+    </div>
+                                                                        </section>
+                    <section data-panel="2" hidden>
+                        <h2 tabindex="-1">トップの写真と見出し</h2>
+                        <p>メイン写真を選ばない場合は、付属の人物写真を使用します。</p>
+                            <div class="sw-field sw-picture" data-image="hero">
+        <input id="sw-hero" type="hidden" name="data[hero]" value="0">
+        <div class="sw-swatch"><svg class="ic ic-leaf" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C2 20 2 8 2 8s10 1 10 13c0-12 10-13 10-13s0 12-10 13z M8.5 8Q9 5 12 2q3 3 3.5 6"/></svg><img alt="" src="/suiha/light.webp"></div>
+        <div><strong>メイン写真</strong><small>横長で余白のある写真が適しています。</small>
+        <div class="sw-tools">
+            <button type="button" data-choose>画像を選ぶ</button>
+            <button type="button" class="sw-text" data-clear hidden>外す</button>
+            <input type="file" accept="image/jpeg,image/png,image/webp" hidden><button type="button" class="sw-text" data-example>見本を使う</button>        </div></div><span class="sw-invalid" hidden></span>
+    </div>
+                                <div class="sw-field sw-picture" data-image="mobile">
+        <input id="sw-mobile" type="hidden" name="data[mobile]" value="0">
+        <div class="sw-swatch"><svg class="ic ic-leaf" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C2 20 2 8 2 8s10 1 10 13c0-12 10-13 10-13s0 12-10 13z M8.5 8Q9 5 12 2q3 3 3.5 6"/></svg><img alt="" hidden></div>
+        <div><strong>スマホ専用写真</strong><small>幅700px以下で切り替わります。</small>
+        <div class="sw-tools">
+            <button type="button" data-choose>画像を選ぶ</button>
+            <button type="button" class="sw-text" data-clear hidden>外す</button>
+            <input type="file" accept="image/jpeg,image/png,image/webp" hidden><button type="button" class="sw-text" data-example>見本を使う</button>        </div></div><span class="sw-invalid" hidden></span>
+    </div>
+                                <div class="sw-field">
+        <label for="sw-headline">メイン見出し</label>
+                    <textarea rows="2" id="sw-headline" name="data[headline]" placeholder="">肌と向き合う、
+わたしの時間。</textarea>
+                <small>改行できます。空欄なら医院名を表示します。</small>        <span class="sw-invalid" hidden></span>
+    </div>
+                                <div class="sw-field">
+        <label for="sw-intro">見出しの下の紹介文</label>
+                    <textarea rows="2" id="sw-intro" name="data[intro]" placeholder="例　初めての方もご相談ください。"></textarea>
+                        <span class="sw-invalid" hidden></span>
+    </div>
+                        </section>
+                    <section data-panel="3" hidden>
+                        <h2 tabindex="-1">ご予約とお問い合わせ</h2>
+                        <p>使う窓口だけ入力します。リンクは予約ページや公式アカウントからコピーしてください。</p>
+                            <div class="sw-field">
+        <label for="sw-reserve">WEB予約のURL</label>
+                    <input id="sw-reserve" type="url" name="data[reserve]" value="" placeholder="https://">
+                <small>未入力の場合、ヘッダーは診療案内などへのリンクになります。</small>        <span class="sw-invalid" hidden></span>
+    </div>
+                                <div class="sw-field">
+        <label for="sw-line">LINEのURL</label>
+                    <input id="sw-line" type="url" name="data[line]" value="" placeholder="https://lin.ee/…">
+                <small>友だち追加やトーク用のリンクを入力します。</small>        <span class="sw-invalid" hidden></span>
+    </div>
+                                <div class="sw-field">
+        <label for="sw-tel">電話番号</label>
+                    <input id="sw-tel" type="tel" name="data[tel]" value="" placeholder="03-0000-0000">
+                <small>半角数字で入力します。ハイフンも使えます。</small>        <span class="sw-invalid" hidden></span>
+    </div>
+                        </section>
+                    <section data-panel="4" hidden>
+                        <h2 tabindex="-1">アクセスと診療時間</h2>
+                        <p>住所に最寄り駅や出口も添えると、初めての方に伝わりやすくなります。</p>
+                            <div class="sw-field">
+        <label for="sw-address">住所・交通案内</label>
+                    <textarea rows="2" id="sw-address" name="data[address]" placeholder="例　東京都〇〇区〇〇 1-2-3
+〇〇駅 東口より徒歩3分"></textarea>
+                        <span class="sw-invalid" hidden></span>
+    </div>
+                                <div class="sw-field">
+        <label for="sw-map">地図のURL</label>
+                    <input id="sw-map" type="url" name="data[map]" value="" placeholder="https://">
+                <small>地図の共有リンクを貼り付けます。</small>        <span class="sw-invalid" hidden></span>
+    </div>
+                                <div class="sw-field">
+        <label for="sw-hours">診療時間・休診日</label>
+                    <textarea rows="2" id="sw-hours" name="data[hours]" placeholder="例　月〜土　10:00〜19:00
+休診日　日曜・祝日"></textarea>
+                <small>アクセス欄に表示される文章です。診療カレンダーは別途設定します。</small>        <span class="sw-invalid" hidden></span>
+    </div>
+                                                </section>
+                    <section data-panel="5" hidden>
+                        <h2 tabindex="-1">反映する内容の確認</h2>
+                        <p>変更した項目に印を付けました。以前の値を消した欄は空欄で反映されます。</p>
+                        <div data-review></div>
+                                                <label class="sw-check"><input name="omit" type="checkbox" value="1"  checked='checked'><span>「Hello world!」をトップのお知らせから外す<small>投稿自体や公開状態は変わりません。</small></span></label>
+                                                                        <label class="sw-check sw-confirm"><input name="confirmed" type="checkbox" value="1"><span>見本の内容を確認しました<small>完了までの流れを体験できます。</small></span></label>
+                    </section>
+                    <p class="sw-message" role="status" aria-live="polite"></p>
+                    <div class="sw-controls">
+                        <button type="button" data-back>← 戻る</button>
+                        <button type="button" class="sw-primary" data-next>次へ　→</button>
+                    </div>
+                    <small class="sw-save-hint">操作見本では実際の予約や公開は行いません。</small>
+                </div>
+                <aside class="sw-pane">
+                    <div class="sw-tools sw-bar"><strong>表示イメージ</strong><div class="sw-tabs"><button type="button" data-device="sp" aria-pressed="true">スマホ</button><button type="button" data-device="pc" aria-pressed="false">PC</button></div>
+                    <button type="button" class="sw-text" data-expand>拡大 ↗</button></div>
+                    <div class="sw-canvas"><iframe title="医院情報の表示見本" sandbox="allow-same-origin" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;ja&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;robots&quot; content=&quot;noindex&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;/suiha/setup/clinic.css?ver=1.25.0&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;/suiha/setup/logo.css?ver=1.25.0&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;/suiha/setup/header-design.css?ver=1.25.0&quot;&gt;
+&lt;style&gt;:root{}html{scroll-behavior:auto;scrollbar-width:thin}body{margin:0}a{pointer-events:none}[data-value]{white-space:pre-line}.sw-bottom{padding:30px 6%;font:16px var(--en);letter-spacing:.09em}#access{padding-block:48px}.head-inner .brand{overflow-wrap:anywhere}.address{min-width:0}.address p{margin:12px 0}.hero-text p:empty{display:none}.sw-about{padding:36px 7%}.sw-about p{margin-top:12px}.news{padding-block:28px}&lt;/style&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;header class=&quot;mast&quot;&gt;&lt;div class=&quot;head-inner&quot;&gt;
+&lt;a class=&quot;brand sl-brand&quot;&gt;&lt;span class=&quot;sl-name&quot;&gt;&lt;svg class=&quot;ic ic-mark&quot; width=&quot;24&quot; height=&quot;24&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.15&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M12 22C-3 20 2 7 2 7c7 2 10 8 10 15z M12 22C27 20 22 7 22 7c-7 2-10 8-10 15z M12 22Q4 10 12 1q8 9 0 21z&quot;/&gt;&lt;/svg&gt;&lt;span data-value=&quot;name&quot;&gt;&lt;/span&gt;&lt;/span&gt;&lt;img class=&quot;sl-img sl-main&quot; alt=&quot;&quot; hidden&gt;&lt;/a&gt;
+&lt;nav&gt;&lt;a&gt;当院について&lt;/a&gt;　&lt;a&gt;アクセス&lt;/a&gt;&lt;/nav&gt;
+&lt;a class=&quot;cta&quot;&gt;&lt;svg class=&quot;ic ic-book&quot; width=&quot;24&quot; height=&quot;24&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.15&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M4 5.5h16v15H4z M4 10h16 M8 3v5 M16 3v5 M8 15l3 3 5-5&quot;/&gt;&lt;/svg&gt;&lt;span data-book&gt;&lt;/span&gt;&lt;/a&gt;&lt;button type=&quot;button&quot; class=&quot;nav-toggle&quot; tabindex=&quot;-1&quot;&gt;&lt;svg class=&quot;ic ic-menu&quot; width=&quot;24&quot; height=&quot;24&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.15&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M4 7.5h16 M4 16.5h16&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+&lt;/div&gt;&lt;/header&gt;
+&lt;main&gt;
+&lt;section class=&quot;hero&quot; data-visual=&quot;full&quot; data-focus=&quot;auto&quot; data-focus-small=&quot;auto&quot;&gt;
+&lt;picture class=&quot;suiha-stock&quot;&gt;&lt;img alt=&quot;&quot;&gt;&lt;/picture&gt;
+&lt;div class=&quot;hero-text&quot;&gt;&lt;p class=&quot;kicker&quot;&gt;AESTHETIC DERMATOLOGY&lt;/p&gt;
+&lt;h1 data-value=&quot;headline&quot;&gt;&lt;/h1&gt;&lt;p class=&quot;lead&quot; data-value=&quot;intro&quot;&gt;&lt;/p&gt;
+&lt;a class=&quot;arrow-link&quot;&gt;当院について &lt;svg class=&quot;ic ic-arrow&quot; width=&quot;24&quot; height=&quot;24&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.15&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M2 12h19l-6-5&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section class=&quot;news wrap&quot; hidden&gt;&lt;h2&gt;お知らせ&lt;/h2&gt;&lt;p&gt;Hello world!&lt;/p&gt;&lt;/section&gt;
+&lt;section class=&quot;sw-about&quot; hidden&gt;&lt;h2 class=&quot;section-title&quot;&gt;&lt;span lang=&quot;en&quot;&gt;About us&lt;/span&gt;&lt;small&gt;当院について&lt;/small&gt;&lt;/h2&gt;&lt;p data-value=&quot;about&quot;&gt;&lt;/p&gt;&lt;/section&gt;
+&lt;section id=&quot;access&quot; class=&quot;section tint&quot;&gt;&lt;div class=&quot;wrap split&quot;&gt;&lt;h2 class=&quot;section-title&quot;&gt;&lt;span lang=&quot;en&quot;&gt;Access&lt;/span&gt;&lt;small&gt;アクセス・診療時間&lt;/small&gt;&lt;/h2&gt;&lt;div class=&quot;address&quot;&gt;&lt;h3 data-value=&quot;name&quot;&gt;&lt;/h3&gt;&lt;p data-value=&quot;address&quot;&gt;&lt;/p&gt;&lt;a class=&quot;arrow-link&quot; data-if=&quot;map&quot;&gt;地図を開く &lt;svg class=&quot;ic ic-arrow&quot; width=&quot;24&quot; height=&quot;24&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.15&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M2 12h19l-6-5&quot;/&gt;&lt;/svg&gt;&lt;/a&gt;
+&lt;p class=&quot;hours&quot; data-value=&quot;hours&quot;&gt;&lt;/p&gt;&lt;a class=&quot;tel&quot; data-value=&quot;tel&quot;&gt;&lt;/a&gt;&lt;div class=&quot;actions&quot;&gt;
+&lt;a class=&quot;cta&quot; data-if=&quot;reserve&quot;&gt;&lt;svg class=&quot;ic ic-book&quot; width=&quot;24&quot; height=&quot;24&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.15&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M4 5.5h16v15H4z M4 10h16 M8 3v5 M16 3v5 M8 15l3 3 5-5&quot;/&gt;&lt;/svg&gt;WEB予約&lt;/a&gt;&lt;a class=&quot;cta outline&quot; data-if=&quot;line&quot;&gt;LINEで相談&lt;/a&gt;
+&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;&lt;/main&gt;
+&lt;div class=&quot;sw-bottom&quot;&gt;© &lt;span data-value=&quot;name&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div>
+                    <small>入力した項目の簡易見本です。リンクは移動しません。</small>
+                </aside>
+            </div>
+        </form>
+        <dialog class="sw-dialog" aria-label="プレビュー">
+            <div class="sw-tools sw-bar"><strong data-dialog-title>表示イメージ</strong><div class="sw-tabs"><button type="button" data-device="sp">スマホ</button><button type="button" data-device="pc">PC</button></div><button type="button" data-close>閉じる</button></div>
+            <div class="sw-canvas"><iframe title="拡大プレビュー" sandbox="allow-same-origin"></iframe></div>
+            <small>表示の確認用です。リンクや予約、スライダーなどの操作は無効です。</small>
+        </dialog>
+        <div class="sw-done" hidden>
+            <div class="sw-cap" lang="en">SETUP COMPLETE</div>
+            <h2 tabindex="-1">初期設定の体験が完了しました</h2>
+                            <p>実際のテーマではここから施術を登録すると、施術一覧と料金表が表示されます。見本の入力内容は保存されません。</p>
+                <button type="button" class="sw-primary" data-again>もう一度試す</button>　<a href="/suiha/clinic/">完成デモに戻る</a>
+                    </div>
+    </section>
+    </main><script src="/suiha/setup/setup.js"></script></body></html>

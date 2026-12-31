@@ -1,0 +1,38 @@
+/* Limit shape and color choices to the header. */
+.mast.mh-soft .head-inner>.cta{border-radius:9px}
+.mast.mh-pill .head-inner>.cta{border-radius:999px}
+.mast.mh-color{background:var(--mh-bg);color:var(--mh-fg)}
+.mast:is(.mh-color,.mh-overlay) :is(.brand,.brand .ic,.nav-toggle){color:inherit}
+.mast:is(.mh-color,.mh-overlay) :is(.brand,.nav-toggle,nav a):hover{color:inherit}
+.mast:is(.mh-color,.mh-overlay) nav a:hover{text-decoration:underline;text-underline-offset:.45em}
+.mast:is(.mh-color,.mh-overlay) :focus-visible{outline-color:var(--mh-fg)}
+.mast.mh-color .head-inner>.cta{box-shadow:inset 0 0 0 1px var(--edge),0 0 0 1px #ffffff7a}
+.mast.mh-color .head-inner>.cta:focus-visible{outline-width:2px;outline-offset:3px}
+@media screen{
+ .mast.mh-overlay{transition:background-color .22s ease,box-shadow .22s ease}
+ .mast.mh-overlay:not(.mh-past):not(:has(.is-open)){background:transparent;box-shadow:none;backdrop-filter:none;color:var(--mh-top);--mh-fg:var(--mh-top)}
+ .mast.mh-overlay.mh-dark{--mh-top:var(--ink);--mh-wash:255,255,255}
+ .mast.mh-overlay.mh-light{--mh-top:white;--mh-wash:14,30,42}
+ .mast.mh-overlay:before{content:'';position:absolute;inset:0 0 -32px;z-index:-1;pointer-events:none;background:linear-gradient(rgba(var(--mh-wash),.82),rgba(var(--mh-wash),.64) calc(100% - 32px),transparent);opacity:0;transition:opacity .22s ease}
+ .mast.mh-overlay:not(.mh-past):not(:has(.is-open)):before{opacity:1}
+ .mast.mh-overlay:not(.mh-past):not(:has(.is-open)) .head-inner>.cta{outline-color:var(--mh-top)}
+ .mast.mh-overlay:not(.mh-past):not(:has(.is-open)) :focus-visible{outline-color:var(--mh-top)}
+ /* Keep the same document geometry before and after the color switch. */
+ .mast.mh-overlay + #content{--mh-space:var(--sl-offset,var(--header));margin-top:calc(-1 * var(--mh-space))}
+ .mast.mh-overlay + #content>.hero:not([data-visual="arch"],[data-visual="split"]){padding-top:calc(var(--mh-space) + 6%);min-height:calc(var(--mh-space) + clamp(515px,44vw,805px))}
+ .mast.mh-overlay + #content>.hero[data-visual="arch"]{padding-top:calc(var(--mh-space) + clamp(42px,4vw,76px))}
+ .mast.mh-overlay + #content>.hero[data-visual="split"]{min-height:calc(var(--mh-space) + clamp(510px,42vw,780px))}
+ .mast.mh-overlay + #content>.hero[data-visual="split"] .hero-text{padding-top:calc(var(--mh-space) + clamp(70px,6vw,106px))}
+}
+@media(max-width:1240px){
+ .mast:is(.mh-color,.mh-overlay) .head-inner nav{background:var(--mh-bg,#fff);color:var(--mh-fg,var(--ink));max-height:calc(100dvh - var(--sl-offset,var(--header)) - var(--wp-offset,0px));overscroll-behavior:contain}
+ .mast:is(.mh-color,.mh-overlay) .head-inner nav a{border-top-color:color-mix(in srgb,currentColor 20%,transparent)}
+}
+@media screen and (max-width:700px){
+ .mast.mh-overlay + #content>.hero:not([data-visual="arch"],[data-visual="split"]){padding-top:calc(var(--mh-space) + clamp(180px,55vw,285px));min-height:calc(var(--mh-space) + clamp(460px,119vw,620px))}
+ .mast.mh-overlay + #content>.hero[data-visual="arch"]{padding-top:calc(var(--mh-space) + 28px)}
+ .mast.mh-overlay + #content>.hero[data-visual="split"]{min-height:0}
+ .mast.mh-overlay + #content>.hero[data-visual="split"] picture{height:calc(var(--mh-space) + clamp(190px,61vw,345px))}
+ .mast.mh-overlay + #content>.hero[data-visual="split"] .hero-text{padding-top:26px}
+}
+@media(prefers-reduced-motion:reduce){.mast.mh-overlay,.mast.mh-overlay:before{transition:none}}

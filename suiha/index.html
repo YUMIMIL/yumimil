@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f8ff">
+<link rel="canonical" href="https://yumimil.com/suiha/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yumimil.com/suiha/">
+<meta property="og:title" content="SUIHA Clinic｜美容クリニックのためのWordPressテーマ">
+<meta property="og:description" content="料金の改定も、休診日のお知らせも、院内で。完成デモと初期設定をお試しいただけます。">
+<meta property="og:image" content="https://yumimil.com/suiha/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>SUIHA Clinic — 美容クリニック向けWordPressテーマ | YUMIMIL STUDIO</title>
+<meta name="description" content="美容クリニックのホームページを院内で更新。施術メニューで料金を変えると、料金表や連動したコラムにも反映。SUIHA Clinicの料金連動や診療カレンダーをデモでお試しください。">
+<link rel="icon" href="/suiha/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/suiha/fonts/fonts.css">
+<link rel="stylesheet" href="/suiha/studio.css">
+<link rel="preload" as="image" href="/suiha/flower.webp">
+<link rel="preload" as="font" href="/suiha/italic.woff" crossorigin>
+<link rel="preload" as="font" href="/suiha/fonts/shippori-mincho-japanese-500-normal.woff2" crossorigin>
+<script src="/suiha/studio.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<defs>
+<symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="currentColor" stroke-width=".6"/></symbol>
+<symbol id="touch" viewBox="0 0 24 24"><path d="M8.4 12V6.2a1.65 1.65 0 013.3 0v6.1-1.6a1.55 1.55 0 013.1 0v2.1-1a1.55 1.55 0 013.1 0v1.6-.6a1.5 1.5 0 013 0v3.1c0 2.9-1.5 4.2-2.1 5.8H9c-1.6-2.6-3.9-5.1-5.5-7.2-1.1-1.6.6-3.3 2-2.2l2.9 2.1V11M4.6 8.1a5.65 5.65 0 1110.9-.7"/></symbol>
+<symbol id="mac" viewBox="0 0 24 24"><rect x="2" y="3.5" width="20" height="14" rx="1.6"/><path d="M9.6 17.5l-.8 3m5.6-3 .8 3M6 20.5h12"/></symbol>
+<symbol id="reset-icon" viewBox="0 0 24 24"><path d="M4.5 10a8 8 0 11.8 6M4 4.7V10h5.3"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.8" width="20" height="14.4" rx="2"/><path d="M3 6l9 7 9-7"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="mast">
+ <div class="rail">
+  <a class="identity" href="#main" lang="en"><img src="/suiha/mark.svg" alt="" width="42" height="42">YUMIMIL <span>STUDIO</span></a>
+  <nav id="nav" aria-label="ページ内メニュー">
+   <a href="#sync">料金連動</a><a href="#features">主な機能</a><a href="#faq">よくある質問</a><a href="#plan">価格・導入</a>
+   <a class="narrow" href="https://yumimil.com/">制作者のポートフォリオ</a>
+  </nav>
+  <a class="topdemo" href="/suiha/clinic/" target="_blank" rel="noopener"><svg><use href="#mac"/></svg>デモサイト<span>を見る</span></a>
+  <button class="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+ </div>
+</header>
+<main id="main">
+<section class="intro" id="suiha">
+ <div class="bloom" aria-hidden="true"></div>
+ <div class="hero">
+  <div class="pitch">
+   <p class="category">美容クリニック向け WordPress テーマ</p>
+   <h1 lang="en">SUIHA <em>Clinic</em></h1>
+   <p class="lead">料金表も、記事の中の金額も。<br>施術料金の変更は、<span>1か所で。</span></p>
+   <p class="amount"><span>買い切り</span><b>29,800</b>円</p>
+  </div>
+  <a class="composition" href="/suiha/clinic/" target="_blank" rel="noopener" aria-label="SUIHA Clinicの完成デモを別タブで見る">
+   <div class="deviceblock" aria-hidden="true">
+    <div class="laptop"><div class="lid"><div class="screen"><iframe src="/suiha/screen.html" title="パソコン表示の見本" width="1360" height="850" tabindex="-1" scrolling="no" inert></iframe></div></div><div class="tray"></div></div>
+    <div class="phone"><div class="glass"><iframe src="/suiha/screen.html" title="スマートフォン表示の見本" width="390" height="844" scrolling="no" tabindex="-1" inert></iframe></div></div>
+   </div>
+  </a>
+  <div class="hero-actions"><a class="primary" href="#trial"><svg><use href="#touch"/></svg>料金を変えて試す</a><button type="button" class="watch"><svg><use href="#play"/></svg>15秒で見る</button></div>
+ </div>
+</section>
+<section class="sync pad" id="sync">
+ <div class="split limit">
+  <div class="left">
+   <div class="label" lang="en">Linked prices</div>
+   <h2>過去の記事を、<br>探し直さなくていい。</h2>
+   <p>施術料金を改定したとき、半年前のコラムも直したか、気になりませんか。</p>
+   <p>SUIHAなら、施術メニューの金額を変えるだけ。料金表にも、連動させた記事にも、新しい金額が反映されます。</p>
+   <p class="small">本文に手入力した金額は、最初に施術と紐づけます。画像内の文字や、症例に記録した過去の実費は変わりません。</p>
+   <a class="line-link wide" href="/suiha/price-sync/" target="_blank" rel="noopener">別の施術で試す</a>
+  </div>
+  <div class="sim" id="trial">
+   <div class="sim-head"><h3>料金連動を体験</h3><button type="button" id="reset"><svg><use href="#reset-icon"/></svg>元に戻す</button></div>
+   <p class="advice">金額を入力するか、ボタンで変更できます。</p>
+   <div class="field">
+    <label for="fee">ピーリング<small>全顔 1回・税込</small></label>
+    <div class="cost"><input id="fee" value="11,000" type="text" inputmode="numeric" autocomplete="off" aria-describedby="err"><span>円</span></div>
+   </div>
+   <p id="err" role="alert" hidden>1〜9桁の数字で入力してください。</p>
+   <button id="apply" type="button">13,200円に変更</button>
+   <div class="result" aria-live="polite" aria-atomic="true">
+    <div><div class="smallhead">料金表</div><p class="lineprice">ピーリング　全顔 1回 <strong class="changed">11,000円</strong></p></div>
+    <div><div class="smallhead">コラム本文</div><p>ピーリングの料金は、全顔1回あたり<strong class="changed">11,000円</strong>（税込）です。</p></div>
+   </div>
+   <small class="fine">架空の料金です。変更内容は保存されません。</small>
+   <a class="line-link narrow" href="/suiha/price-sync/" target="_blank" rel="noopener">別の施術で試す</a>
+  </div>
+ </div>
+</section>
+<section class="features pad" id="features">
+ <div class="limit">
+  <div class="label" lang="en">Features</div><h2>患者さんの「知りたい」に、<wbr>応えるページを。</h2>
+  <div class="tabs" role="tablist" aria-label="主な機能">
+   <button type="button" id="t1" role="tab" aria-controls="f1" aria-selected="true">施術と料金</button>
+   <button type="button" id="t2" role="tab" aria-controls="f2" aria-selected="false" tabindex="-1">診療日</button>
+   <button type="button" id="t3" role="tab" aria-controls="f3" aria-selected="false" tabindex="-1">初診案内</button>
+  </div>
+  <article class="feature" id="f1" role="tabpanel" aria-labelledby="t1">
+   <img src="/suiha/serum.webp" alt="" loading="lazy" width="960" height="640">
+   <div><h3>気になる施術を比べて、<br>費用の目安まで。</h3><p>お悩みから施術を絞り込み、料金や所要時間を比較。料金表では、選んだ施術を各1回受けた場合の概算がわかります。概算は非表示にもできます。</p><a href="/suiha/clinic/#menu" class="line-link" target="_blank" rel="noopener">施術を比較してみる</a></div>
+  </article>
+  <article class="feature" id="f2" role="tabpanel" aria-labelledby="t2" hidden>
+   <img src="/suiha/guide-2.webp" loading="lazy" alt="" width="764" height="508">
+   <div><h3>希望する先生は、<br>いつ診ていますか？</h3><p>医師のプロフィールから担当日を確認。院内ではいつもの担当曜日を登録し、休診・代診や診療時間が変わる日だけを調整できます。</p><a href="/suiha/clinic/#doctor" class="line-link" target="_blank" rel="noopener">医師から担当日を探す</a></div>
+  </article>
+  <article class="feature" id="f3" role="tabpanel" aria-labelledby="t3" hidden>
+   <img src="/suiha/space.webp" loading="lazy" alt="" width="1536" height="1024">
+   <div><h3>初めての来院前に、<br>当日の流れを手元に。</h3><p>持ち物のチェックリスト、お支払い、予約変更の方法をまとめて案内。スマホの画面下には、医院でお使いの予約ページへのボタンを設置できます。</p><a href="/suiha/clinic/first-visit/" class="line-link" target="_blank" rel="noopener">初診案内を見る</a></div>
+  </article>
+ </div>
+</section>
+<section class="setup pad" id="install">
+ <div class="limit split">
+  <div class="left">
+   <div class="label" lang="en">Getting started</div>
+   <h2>購入から、<br>最初の施術登録まで。</h2>
+   <ol class="install-steps">
+    <li><span>01</span><div>「外観」の「テーマ」から、購入したZIPを解凍せずに追加します。</div></li>
+    <li><span>02</span><div>5ステップの初期設定で、写真や予約先、診療時間を入力。下書きも保存できます。</div></li>
+    <li><span>03</span><div>施術を1件登録して公開し、スマホで料金表と予約ボタンを確認しましょう。</div></li>
+   </ol>
+   <div class="install-actions">
+    <a class="line-link" href="/suiha/setup/" target="_blank" rel="noopener">初期設定を試す</a>
+    <a class="line-link" href="/suiha/SUIHA-Quickstart-1.25.0.pdf" target="_blank" rel="noopener">導入ガイドを読む<span>PDF・4ページ</span></a>
+   </div>
+  </div>
+  <div class="editor">
+   <div class="swatches" role="group" aria-label="デザインの色見本"><span>カラーを選ぶ</span>
+    <button aria-pressed="true" aria-label="ブルー" data-hue="blue"></button>
+    <button aria-pressed="false" aria-label="ピンク" data-hue="rose"></button>
+    <button aria-pressed="false" aria-label="グリーン" data-hue="sage"></button>
+   </div>
+   <div class="design" data-ink="blue">
+    <div class="sample-logo">SUIHA <i>CLINIC</i></div>
+    <img src="/suiha/guide-1.webp" loading="lazy" alt="テーマの配色見本" width="764" height="508">
+    <div class="layout"><span>初めての方へ</span><span>WEB予約</span></div>
+   </div>
+
+  </div>
+ </div>
+</section>
+<section class="faq pad" id="faq">
+ <div class="limit">
+  <div class="label" lang="en">FAQ</div><h2>よくある質問</h2>
+  <div class="questions">
+   <details><summary>購入後、最初に何をすればいいですか？</summary><p>WordPressが使えるサーバーと、テーマを追加できる管理者アカウントをご用意ください。「外観」の「テーマ」で「新しいテーマを追加」を選び、「テーマのアップロード」から購入したZIPを解凍せずに選択します。既存サイトは非公開のコピーでお試しください。詳しい流れは<a href="#install">初期設定の体験と導入ガイド</a>で確認できます。</p></details>
+   <details><summary>記事に直接書いた金額も、自動で変わりますか？</summary><p>手入力のままでは変わりません。「料金の使用箇所」で候補を確認し、記事内の金額を選んで「施術料金を挿入」から施術と紐づけます。次回から施術メニューの変更が反映されます。</p></details>
+   <details><summary>管理画面ではどんな操作ができますか？</summary><p>管理画面の「SUIHA」を開くと、施術の料金変更、休診日の登録、記事の作成にすぐ進めます。<a href="/suiha/dashboard.jpg" target="_blank" rel="noopener" style="display:block;margin-top:1em;text-decoration:underline"><img src="/suiha/dashboard.jpg" alt="施術、料金、診療カレンダーをまとめて管理できるSUIHAの画面例" loading="lazy" style="width:100%;height:auto;margin-bottom:.65em">管理画面の見本を拡大する ↗</a></p></details>
+   <details><summary>今使っている予約システムはそのまま使えますか？</summary><p>外部の予約ページや公式LINEへのリンクを登録できます。予約枠の管理、決済、電子カルテとの連携は含まれません。</p></details>
+   <details><summary>すでにあるWordPressサイトにも導入できますか？</summary><p>テーマを有効化した時点でサイトの表示が変わります。まずはバックアップを取り、非公開のテスト用コピーでお試しください。他テーマ独自の機能やレイアウトは自動で引き継がれません。サイト移行や設置代行、継続保守は含まれません。</p></details>
+   <details><summary>デモサイトと同じ内容が最初から入っていますか？</summary><p>デモは架空のクリニックの表示例です。記事、医師、症例、料金は自動登録されません。写真とイラストにはAI生成素材を使用しています。症例見本は同じイラストの白黒とカラーで、実際の治療例ではありません。内容・素材は医院でご用意ください。</p></details>
+  </div>
+ </div>
+</section>
+<section class="plan pad" id="plan">
+ <div class="limit split">
+  <div><div class="label" lang="en">Price</div><h2 class="product" lang="en">SUIHA <em>Clinic</em></h2><p class="amount"><span>買い切り</span><b>29,800</b>円</p>
+   <p class="launch">BOOTHで販売準備中です。</p>
+   <a class="primary" href="/suiha/clinic/" target="_blank" rel="noopener"><svg><use href="#mac"/></svg>完成デモを見る</a>
+  </div>
+  <div class="spec">
+   <dl>
+    <div><dt>商品内容</dt><dd>WordPressテーマ 1種類（v1.25.0）<br>日本語の導入・更新ガイド、ライセンス</dd></div>
+    <div><dt>導入の流れ</dt><dd><a href="/suiha/SUIHA-Quickstart-1.25.0.pdf" target="_blank" rel="noopener">かんたん導入ガイド（PDF・4ページ）</a></dd></div>
+    <div><dt>動作環境</dt><dd>インストール型WordPress 6.6以上<br>PHP 8.2以上を想定</dd></div>
+    <div><dt>別途必要</dt><dd>サーバー、独自ドメイン</dd></div>
+   </dl>
+   <p class="small">テーマの利用に月額料金はかかりません。利用中のサーバーや外部予約サービスなどの費用は別途ご確認ください。</p>
+  </div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="limit">
+  <div class="foot-in">
+   <div><a class="identity" href="#main" lang="en"><img src="/suiha/mark.svg" alt="" width="42" height="42">YUMIMIL <span>STUDIO</span></a>
+    <p>クリニックやサロンの運営経験をもとに、<br>お店の人が自分で更新できるテーマをつくっています。</p></div>
+   <nav aria-label="フッター"><a href="https://yumimil.com/">制作者のポートフォリオ</a><a href="mailto:yumi@yumimil.com?subject=SUIHA%20Clinic"><svg><use href="#mail"/></svg>お問い合わせ</a></nav>
+  </div>
+  <div class="credits">© YUMIMIL STUDIO</div>
+ </div>
+</footer>
+<dialog id="movie" aria-label="料金連動の動画">
+ <button type="button" class="close" aria-label="動画を閉じる">×</button>
+ <video controls muted playsinline preload="none" aria-label="料金表と連動した記事が11,000円から13,200円に変更される15秒の動画" src="/suiha/reel.mp4"></video>
+</dialog>
+</body></html>

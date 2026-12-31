@@ -1,0 +1,26 @@
+SUIHA Clinic   /   Fonts
+
+Fontsource 6.0.1  |  SIL Open Font License 1.1
+
+各書体の著作権表示とライセンス本文は、このフォルダの各 -OFL.txt をご覧ください。
+
+Shippori Mincho   500    @fontsource/shippori-mincho
+Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho)
+
+Zen Kaku Gothic New   500    @fontsource/zen-kaku-gothic-new
+Copyright 2022 The Zen Kaku Gothic Project Authors (https://github.com/googlefonts/zen-kakugothic)
+
+Zen Maru Gothic   500    @fontsource/zen-maru-gothic
+Copyright 2021 The Zen Maru Gothic Project Authors (https://github.com/googlefonts/zen-marugothic)
+
+Kaisei Decol   500    @fontsource/kaisei-decol
+Copyright 2020 The Kaisei Project Authors (https://github.com/Font-Kai/Kaisei)
+
+Cormorant Garamond   500    @fontsource/cormorant-garamond
+Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+
+Jost   400    @fontsource/jost
+Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+
+Nunito   500    @fontsource/nunito
+Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
