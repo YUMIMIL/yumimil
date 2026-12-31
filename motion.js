@@ -115,21 +115,23 @@
   function build(){
     resetLayers();current=-1;
     items=Array.from(deck.querySelectorAll('.work'));
+    works.style.setProperty('--slides',items.length);
+    works.style.setProperty('--steps',Math.max(1,items.length-1));
     picker.replaceChildren();lens?.remove();
     picker.setAttribute('aria-label',local('代表作を選ぶ','Choose a featured project'));
     selectors=items.map((el,i)=>{
       const btn=document.createElement('button');btn.type='button';
-      btn.textContent=nameOf(featured[i]);btn.onclick=()=>jumpTo(i);
+      btn.textContent=shortName(featured[i]);btn.setAttribute('aria-label',nameOf(featured[i]));btn.onclick=()=>jumpTo(i);
       picker.append(btn);
       let more=el.querySelector('.more-info');
       if(!more){
         more=document.createElement('span');more.className='more-info';more.setAttribute('aria-hidden','true');
-        more.innerHTML='View project '+plus;el.querySelector('.work-summary').append(more);
+        more.innerHTML=local('詳しく見る','View project')+' '+plus;el.querySelector('.work-summary').append(more);
       }
       return btn;
     });
     lens=document.createElement('span');lens.id='lens';lens.setAttribute('aria-hidden','true');
-    lens.innerHTML='<span>View</span>';deck.append(lens);
+    lens.innerHTML='<span>'+local('見る','View')+'</span>';deck.append(lens);
     if(indexMode&&on){
       each('#list .row:not([hidden])',(el,i)=>{if(i<7)lift(el,i*38)});
     }
