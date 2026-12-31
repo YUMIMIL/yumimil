@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "studio.yumimil.com" }],
+      "destination": "/studio/index.html"
+    },
+    { "source": "/demo/suiha", "destination": "/suiha/clinic/index.html" },
+    { "source": "/demo/suiha/", "destination": "/suiha/clinic/index.html" }
+  ]
+}
